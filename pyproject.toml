@@ -15,7 +15,7 @@ dev = [
     "pylint", 
     "pytest",
     # "jinja-templating[dev] @ file:///app/jinja-templating",
-    "devops-tools[dev] @ file:///app/devops-tools",
+    "devops-tools[dev] @ file:///opt/projects/devops-tools",
 ]
 
 run = [
