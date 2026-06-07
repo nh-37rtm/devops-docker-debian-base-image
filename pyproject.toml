@@ -1,0 +1,35 @@
+[project]
+
+name = "devops-docker-debian-base-image"
+version = "0.1.0"
+description = "devops docker debian base image"
+authors = [
+    { name = "Nicolas Heim" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.optional-dependencies]
+
+dev = [
+    "pylint", 
+    "pytest",
+    # "jinja-templating[dev] @ file:///app/jinja-templating",
+    "devops-tools[dev] @ file:///app/devops-tools",
+]
+
+run = [
+    "devops-tools @ git+https://github.com/nh-37rtm/devops-tools@master",
+]
+
+[tool.setuptools.data-files]
+"devops-shared-data/docker-files/debian-base/" = ["resources/*"]
+
+[tool.black]
+line-length = 70
+
+[tool.pytest.ini_options]
+log_cli = true
+log_cli_level = "INFO"
+
+
