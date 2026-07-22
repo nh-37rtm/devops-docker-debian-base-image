@@ -15,7 +15,7 @@ dev = [
     "pylint", 
     "pytest",
     # "jinja-templating[dev] @ file:///app/jinja-templating",
-    "devops-tools[dev] @ file:///opt/projects/devops-tools",
+    "devops-tools[dev] @ file:///app/devops/devops-tools",
 ]
 
 run = [
@@ -25,6 +25,7 @@ run = [
 [tool.setuptools.data-files]
 "devops-shared-data/docker-files/debian-base/" = ["resources/*"]
 
+
 [tool.black]
 line-length = 70
 
@@ -33,3 +34,9 @@ log_cli = true
 log_cli_level = "INFO"
 
 
+[build-system]
+requires = [
+  "setuptools >= 40.9.0",
+]
+
+build-backend = "setuptools.build_meta"

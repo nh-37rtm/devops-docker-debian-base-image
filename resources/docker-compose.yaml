@@ -1,0 +1,8 @@
+version: "3.9"
+
+services:
+  debian-base:
+    build:
+      context: ${VIRTUAL_ENV}/devops-shared-data
+      dockerfile: docker-files/debian-base/Dockerfile
+    image: debian-base:latest
