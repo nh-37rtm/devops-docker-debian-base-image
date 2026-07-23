@@ -24,6 +24,7 @@ run = [
 
 [tool.setuptools.data-files]
 "devops-shared-data/docker-files/debian-base/" = ["resources/*"]
+# "devops-shared-data/scripts" = ["resources/scripts/*"]
 
 
 [tool.black]
